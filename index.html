@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en" x-data="{}">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>E-commerce Registration</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script defer src="https://unpkg.com/alpinejs@3.x.x/dist/cdn.min.js"></script>
+</head>
+<body class="bg-gray-100 text-gray-900">
+
+  <div class="container mx-auto my-10 p-6 bg-white shadow-lg rounded-lg w-full max-w-lg">
+    <h2 class="text-2xl font-bold mb-6 text-center text-green-600">Customer Registration</h2>
+
+    <form class="space-y-4" x-data="{showPassword: false}">
+      <div>
+        <label class="block font-semibold mb-1">Full Name</label>
+        <input type="text" class="w-full border rounded-lg px-3 py-2 focus:ring-2 focus:ring-green-400" placeholder="Enter your name" required>
+      </div>
+
+      <div>
+        <label class="block font-semibold mb-1">Email</label>
+        <input type="email" class="w-full border rounded-lg px-3 py-2 focus:ring-2 focus:ring-green-400" placeholder="Enter your email" required>
+      </div>
+
+      <div>
+        <label class="block font-semibold mb-1">Phone Number</label>
+        <input type="tel" class="w-full border rounded-lg px-3 py-2 focus:ring-2 focus:ring-green-400" placeholder="07xx xxx xxx" required>
+      </div>
+
+      <div>
+        <label class="block font-semibold mb-1">Password</label>
+        <div class="relative">
+          <input :type="showPassword ? 'text' : 'password'" class="w-full border rounded-lg px-3 py-2 focus:ring-2 focus:ring-green-400" placeholder="Enter password" required>
+          <button type="button" @click="showPassword = !showPassword" class="absolute right-2 top-2 text-sm text-blue-500">
+            Show
+          </button>
+        </div>
+      </div>
+
+      <div>
+        <label class="block font-semibold mb-1">Address</label>
+        <textarea class="w-full border rounded-lg px-3 py-2 focus:ring-2 focus:ring-green-400" placeholder="Enter your address" required></textarea>
+      </div>
+
+      <button type="submit" class="w-full bg-green-600 text-white py-2 rounded-lg hover:bg-green-700 transition">Register</button>
+    </form>
+  </div>
+
+</body>
+</html>
